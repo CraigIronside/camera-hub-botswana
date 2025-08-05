@@ -1,0 +1,33 @@
+<h1>About Us Page</h1>
+<h1>Contact Page</h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camera Hub Botswana</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/carousel.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo"><h2>Camera Hub Botswana</h2></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <section class="hero" id="home">
+    <h1>Capture Botswana. Inspire the world.</h1>
+    <p>Top-tier cameras and accessories in Gaborone. Expert advice and personalized service.</p>
+  </section>
+</body>
+</html>
+
+<h1>Product Detail Page</h1>
+<h1>Services Page</h1>
+<h1>Shop Page</h1>
